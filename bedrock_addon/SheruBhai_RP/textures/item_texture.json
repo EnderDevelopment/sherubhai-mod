@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "sherubhai",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "sheru_roar": {
+      "textures": "textures/items/sheru_roar"
+    }
+  }
+}

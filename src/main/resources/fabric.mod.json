@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sherubhai",
+  "version": "1.0.0",
+  "name": "Sheru Bhai",
+  "description": "Sheru bhai aa gaya! A golden lion roar item and command.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.sherubhai.SherubhaiMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

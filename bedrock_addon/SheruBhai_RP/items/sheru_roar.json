@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "sherubhai:sheru_roar",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "sheru_roar",
+      "minecraft:display_name": {
+        "value": "item.sherubhai:sheru_roar.name",
+        "localized": true
+      }
+    }
+  }
+}

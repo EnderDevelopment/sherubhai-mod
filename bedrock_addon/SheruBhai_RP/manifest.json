@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Sheru Bhai Resources",
+    "description": "Textures and lang for Sheru Bhai add-on.",
+    "uuid": "c4d5e6f7-a8b9-4c0d-1e2f-3a4b5c6d7e8f",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 70]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d5e6f7a8-b9c0-4d1e-2f3a-4b5c6d7e8f9a",
+      "version": [1, 0, 0]
+    }
+  ]
+}
